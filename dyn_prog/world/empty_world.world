@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<sdf version="1.5">
+	<world name="default">
+		<!-- A global light source -->
+		<include>
+			<uri>model://sun</uri>
+		</include>
+
+		<!-- A ground plane -->
+		<include>
+			<uri>model://ground_plane</uri>
+		</include>
+
+        <!--include>
+			<uri>model://postbox</uri>
+            <pose>3 3 0 0 0 0</pose>
+		</include-->
+
+        <include>
+			<uri>model://node</uri>
+            <pose>0 0 0 0 0 0</pose>
+		</include>
+
+        <include>
+			<uri>model://node1</uri>
+            <pose>2 1.8 0 0 0 0</pose>
+		</include>
+
+        <include>
+			<uri>model://node2</uri>
+            <pose>2 0 0 0 0 0</pose>
+		</include>
+
+        <include>
+			<uri>model://node3</uri>
+            <pose>2 -1.8 0 0 0 0</pose>
+		</include>
+
+        <include>
+			<uri>model://node4</uri>
+            <pose>4 1.8 0 0 0 0</pose>
+		</include>
+
+        <include>
+			<uri>model://node5</uri>
+            <pose>4 0 0 0 0 0</pose>
+		</include>
+
+        <include>
+			<uri>model://node6</uri>
+            <pose>4 -1.8 0 0 0 0</pose>
+		</include>
+
+        <include>
+			<uri>model://node7</uri>
+            <pose>6 0.95 0 0 0 0</pose>
+		</include>
+
+        <include>
+			<uri>model://node8</uri>
+            <pose>6 -1.15 0 0 0 0</pose>
+		</include>
+
+        <include>
+			<uri>model://node9</uri>
+            <pose>8 -0.2 0 0 0 0</pose>
+		</include>
+
+
+
+
+        <!--include>
+			<uri>model://turtlebot</uri>
+            <pose>0 0 0 0 0 0</pose>
+		</include-->
+
+
+	</world>
+</sdf>
